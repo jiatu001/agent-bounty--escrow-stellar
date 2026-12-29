@@ -1,0 +1,58 @@
+[
+  {
+    "scenario": "happy-path",
+    "bounty_id": "b0b8c03",
+    "proof_hash": "271ab3c7c4fd15359bb0c106e8d91ccc22f3a0bd147ce39974fa05aac29ec428",
+    "accounts": {
+      "sponsor": "GD5FQ6BPYDQAV7RVOAS2NLGYQWRTQTYRIUGUTDQ2U57MSFDED4IXJVCC",
+      "worker": "GCUORVFLPQF4UQERM4TRKDDGFZERJEYPMXMUFJZABFFVQIIZNXCC4EH5",
+      "arbiter": "GDBVGHG3BWMLUJNWXKIPSJQ5IAFLJRCSAKHSVZAKUVJ657V5JS5A2U3D",
+      "escrow": "GB6RHLHMT3TRULBMWSBXJOZ2IBSM4DZ765YQJMDASMHMHWAGSYAJ4TQB"
+    },
+    "tx": {
+      "create_escrow": "fc99b2bb4a4c6e285f700166bdda154a876c975132578f83b0b63c8fcb61aad8",
+      "set_multisig": "d3bb26f22b634aaa8187f56fc07c2413b2b609ae288e8ebedbe0a913bc25f723",
+      "submit_proof": "4af090586ab79942a9cb84253e39dd50aa7c77e6a86a3a0c251bccec5cabca87",
+      "release": "2327dca58ded29821b0232cf3a0cad7390417bfd9cf2bdd630b9865eb781f6c6"
+    },
+    "explorer": {
+      "create_escrow": "https://stellar.expert/explorer/testnet/tx/fc99b2bb4a4c6e285f700166bdda154a876c975132578f83b0b63c8fcb61aad8",
+      "set_multisig": "https://stellar.expert/explorer/testnet/tx/d3bb26f22b634aaa8187f56fc07c2413b2b609ae288e8ebedbe0a913bc25f723",
+      "submit_proof": "https://stellar.expert/explorer/testnet/tx/4af090586ab79942a9cb84253e39dd50aa7c77e6a86a3a0c251bccec5cabca87",
+      "release": "https://stellar.expert/explorer/testnet/tx/2327dca58ded29821b0232cf3a0cad7390417bfd9cf2bdd630b9865eb781f6c6"
+    },
+    "balances_xlm": {
+      "sponsor": "9984.9999900",
+      "worker": "10009.9999900",
+      "escrow": "4.9999600"
+    }
+  },
+  {
+    "scenario": "timeout-refund",
+    "bounty_id": "b6a3f16",
+    "proof_hash": "5c22759bd8c39222e10b47f6850bb022b07a5214431918bcadc080afc07fca25",
+    "accounts": {
+      "sponsor": "GAO6HORDELHMOXM4PDO7KQL6LWHRU2MEH73OPMNG7R77O3KIGUMZDAWP",
+      "worker": "GBAGMFINOL2HDAFVN7BWTHDQCARQ2HNXLNKXODSTDHXMNSOOMMER2JNO",
+      "arbiter": "GCF2GQWGRIE6UIMGHMBG3TLDGYO3KVKXGMIQU65GL4Z6OLOOQZGYTBLC",
+      "escrow": "GBRLNA3C34ZHV2RGP7MGELLUZB2PTJIP4B3PLLYFB3HC427M6IATSPWN"
+    },
+    "tx": {
+      "create_escrow": "d8c00c69f5fb33720ffc62779e496e37feb256dd1985168204d6c0bc4ecc6cc3",
+      "set_multisig": "6b5e865e55062470a131580e230a02e4ccc909c5b6cb917db07d804e5fef4490",
+      "submit_proof": "d22519e87a5b056f3e03ae98428a1f676ed011e3f9e4e7a6a8967845b6e0f054",
+      "refund": "fcc114d6340566e51a394367a37f0611ddfd4fdcf479019d85e5bb0c192a531f"
+    },
+    "explorer": {
+      "create_escrow": "https://stellar.expert/explorer/testnet/tx/d8c00c69f5fb33720ffc62779e496e37feb256dd1985168204d6c0bc4ecc6cc3",
+      "set_multisig": "https://stellar.expert/explorer/testnet/tx/6b5e865e55062470a131580e230a02e4ccc909c5b6cb917db07d804e5fef4490",
+      "submit_proof": "https://stellar.expert/explorer/testnet/tx/d22519e87a5b056f3e03ae98428a1f676ed011e3f9e4e7a6a8967845b6e0f054",
+      "refund": "https://stellar.expert/explorer/testnet/tx/fcc114d6340566e51a394367a37f0611ddfd4fdcf479019d85e5bb0c192a531f"
+    },
+    "balances_xlm": {
+      "sponsor": "9994.9999900",
+      "worker": "9999.9999900",
+      "escrow": "4.9999600"
+    }
+  }
+]
